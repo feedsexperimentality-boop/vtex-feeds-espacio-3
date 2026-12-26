@@ -1,0 +1,10 @@
+{
+  "espacio": 3,
+  "bytes": 20778527,
+  "limite": 1073741824,
+  "porcentaje": 1.9,
+  "archivo_mayor": "tienda/google.xml",
+  "archivo_mayor_bytes": 7025336,
+  "limite_archivo": 104857600,
+  "alerta": false
+}

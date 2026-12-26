@@ -1,0 +1,92 @@
+{
+  "tienda": "Tienda Yamaha",
+  "actualizado": "2026-12-25T21:42:45.273Z",
+  "frecuencia_horas": 24,
+  "duracion_segundos": 34,
+  "productos_vtex": 9643,
+  "productos": 9638,
+  "grupos_de_precio": 23,
+  "skus_encontrados": 9901,
+  "skus": 5818,
+  "agotados": 4083,
+  "productos_sin_precio": 3988,
+  "lista_agotados": true,
+  "incompletos": 0,
+  "link_roto": 0,
+  "links_rotos": [],
+  "cambios": {
+    "nuevos": 1,
+    "modificados": 0,
+    "eliminados": 6
+  },
+  "fuente_precio": {
+    "tax": 5818
+  },
+  "feeds": [
+    "meta",
+    "google",
+    "tiktok",
+    "pinterest"
+  ],
+  "exclusiones": [],
+  "excluidos": {
+    "meta": 0,
+    "google": 0,
+    "tiktok": 0,
+    "pinterest": 0
+  },
+  "config": "XCiM75dYs6gI",
+  "historial": [
+    {
+      "fecha": "2026-12-25T21:42:45.273Z",
+      "skus": 5818,
+      "skus_encontrados": 9901,
+      "agotados": 4083,
+      "incompletos": 0,
+      "nuevos": 1,
+      "modificados": 0,
+      "eliminados": 6
+    },
+    {
+      "fecha": "2026-12-24T22:10:24.451Z",
+      "skus": 5823,
+      "skus_encontrados": 9906,
+      "agotados": 4083,
+      "incompletos": 0,
+      "nuevos": 9,
+      "modificados": 3,
+      "eliminados": 45
+    },
+    {
+      "fecha": "2026-12-23T21:20:06.555Z",
+      "skus": 5859,
+      "skus_encontrados": 9920,
+      "agotados": 4061,
+      "incompletos": 0,
+      "nuevos": 54,
+      "modificados": 1,
+      "eliminados": 34
+    },
+    {
+      "fecha": "2026-12-22T21:19:06.053Z",
+      "skus": 5839,
+      "skus_encontrados": 9930,
+      "agotados": 4091,
+      "incompletos": 0,
+      "nuevos": 67,
+      "modificados": 1,
+      "eliminados": 28
+    },
+    {
+      "fecha": "2026-12-21T20:59:07.254Z",
+      "skus": 5800,
+      "skus_encontrados": 9930,
+      "agotados": 4130,
+      "incompletos": 0,
+      "primera_vez": true,
+      "nuevos": 5800,
+      "modificados": 0,
+      "eliminados": 0
+    }
+  ]
+}
