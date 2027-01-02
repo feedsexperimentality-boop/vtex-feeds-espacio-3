@@ -1,0 +1,152 @@
+{
+  "tienda": "Tienda Yamaha",
+  "actualizado": "2027-01-01T12:47:30.786Z",
+  "frecuencia_horas": 24,
+  "duracion_segundos": 23,
+  "productos_vtex": 9646,
+  "productos": 9646,
+  "grupos_de_precio": 23,
+  "skus_encontrados": 9917,
+  "skus": 5914,
+  "agotados": 4003,
+  "productos_sin_precio": 3906,
+  "lista_agotados": true,
+  "incompletos": 0,
+  "link_roto": 0,
+  "links_rotos": [],
+  "cambios": {
+    "nuevos": 116,
+    "modificados": 4,
+    "eliminados": 13
+  },
+  "fuente_precio": {
+    "tax": 5914
+  },
+  "feeds": [
+    "meta",
+    "google",
+    "tiktok",
+    "pinterest"
+  ],
+  "exclusiones": [],
+  "excluidos": {
+    "meta": 0,
+    "google": 0,
+    "tiktok": 0,
+    "pinterest": 0
+  },
+  "config": "XCiM75dYs6gI",
+  "historial": [
+    {
+      "fecha": "2027-01-01T12:47:30.786Z",
+      "skus": 5914,
+      "skus_encontrados": 9917,
+      "agotados": 4003,
+      "incompletos": 0,
+      "nuevos": 116,
+      "modificados": 4,
+      "eliminados": 13
+    },
+    {
+      "fecha": "2026-12-31T10:52:09.508Z",
+      "skus": 5811,
+      "skus_encontrados": 9904,
+      "agotados": 4093,
+      "incompletos": 0,
+      "nuevos": 33,
+      "modificados": 2,
+      "eliminados": 34
+    },
+    {
+      "fecha": "2026-12-30T08:45:02.175Z",
+      "skus": 5812,
+      "skus_encontrados": 9906,
+      "agotados": 4094,
+      "incompletos": 0,
+      "nuevos": 25,
+      "modificados": 1,
+      "eliminados": 32
+    },
+    {
+      "fecha": "2026-12-29T04:52:32.555Z",
+      "skus": 5819,
+      "skus_encontrados": 9906,
+      "agotados": 4087,
+      "incompletos": 0,
+      "nuevos": 32,
+      "modificados": 3,
+      "eliminados": 21
+    },
+    {
+      "fecha": "2026-12-27T23:57:03.396Z",
+      "skus": 5808,
+      "skus_encontrados": 9906,
+      "agotados": 4098,
+      "incompletos": 0,
+      "nuevos": 0,
+      "modificados": 0,
+      "eliminados": 3
+    },
+    {
+      "fecha": "2026-12-26T22:48:03.848Z",
+      "skus": 5811,
+      "skus_encontrados": 9906,
+      "agotados": 4095,
+      "incompletos": 0,
+      "nuevos": 7,
+      "modificados": 0,
+      "eliminados": 14
+    },
+    {
+      "fecha": "2026-12-25T21:42:45.273Z",
+      "skus": 5818,
+      "skus_encontrados": 9901,
+      "agotados": 4083,
+      "incompletos": 0,
+      "nuevos": 1,
+      "modificados": 0,
+      "eliminados": 6
+    },
+    {
+      "fecha": "2026-12-24T22:10:24.451Z",
+      "skus": 5823,
+      "skus_encontrados": 9906,
+      "agotados": 4083,
+      "incompletos": 0,
+      "nuevos": 9,
+      "modificados": 3,
+      "eliminados": 45
+    },
+    {
+      "fecha": "2026-12-23T21:20:06.555Z",
+      "skus": 5859,
+      "skus_encontrados": 9920,
+      "agotados": 4061,
+      "incompletos": 0,
+      "nuevos": 54,
+      "modificados": 1,
+      "eliminados": 34
+    },
+    {
+      "fecha": "2026-12-22T21:19:06.053Z",
+      "skus": 5839,
+      "skus_encontrados": 9930,
+      "agotados": 4091,
+      "incompletos": 0,
+      "nuevos": 67,
+      "modificados": 1,
+      "eliminados": 28
+    },
+    {
+      "fecha": "2026-12-21T20:59:07.254Z",
+      "skus": 5800,
+      "skus_encontrados": 9930,
+      "agotados": 4130,
+      "incompletos": 0,
+      "primera_vez": true,
+      "nuevos": 5800,
+      "modificados": 0,
+      "eliminados": 0
+    }
+  ]
+}
